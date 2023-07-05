@@ -255,3 +255,48 @@ _**expand_ipv6(ip_address)**_
   Return type:
 
     str
+
+## Country Class
+_**class Country(csv_file_path)**_
+
+  Initiate Country class and load the IP2Location Country Information CSV file. This database is free for download at https://www.ip2location.com/free/country-information.
+
+  Parameters:
+
+    csv_file_path (str) – (Required) The file path links to IP2Location Country Information CSV file.
+
+_**get_country_info(country_code)**_
+
+  Provide a ISO 3166 country code to get the country information in array. Will return a full list of countries information if country code not provided.
+
+  Parameters:
+
+    country_code (str) – (Required) The ISO 3166 country code of a country.
+
+  Returns:
+
+    Returns the country information in dict. Refer below table for the fields avaliable in the dict.
+
+  Return type:
+
+    dict
+
+  RETURN FIELDS
+
+| Field Name       | Description                                                  |
+| ---------------- | ------------------------------------------------------------ |
+| country_code     | Two-character country code based on ISO 3166.                |
+| country_alpha3_code | Three-character country code based on ISO 3166.           |
+| country_numeric_code | Three-character country code based on ISO 3166.          |
+| capital          | Capital of the country.                                      |
+| country_demonym  | Demonym of the country.                                      |
+| total_area       | Total area in km{sup}`2`.                                    |
+| population       | Population of year 2014.                                     |
+| idd_code         | The IDD prefix to call the city from another country.        |
+| currency_code    | Currency code based on ISO 4217.                             |
+| currency_name    | Currency name.                                               |
+| currency_symbol  | Currency symbol.                                             |
+| lang_code        | Language code based on ISO 639.                              |
+| lang_name        | Language name.                                               |
+| cctld            | Country-Code Top-Level Domain.                               |
+
