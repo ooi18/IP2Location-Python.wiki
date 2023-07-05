@@ -37,7 +37,7 @@
 | latitude         |     City latitude. Defaults to capital city latitude if city is unknown. |
 | longitude        |     City longitude. Defaults to capital city longitude if city is unknown. |
 | domain           |     Internet domain name associated with IP address range. |
-| zipcode          |     ZIP code or Postal code. 172 countries supported](https://www.ip2location.com/zip-code-coverage). |
+| zipcode          |     ZIP code or Postal code. [172 countries supported](https://www.ip2location.com/zip-code-coverage). |
 | timezone         |     UTC time zone (with DST supported). |
 | netspeed         |     Internet connection type. |
 | idd_code         |     The IDD prefix to call the city from another country. |
@@ -46,11 +46,11 @@
 | weather_name     |     The name of the nearest weather observation station. |
 | mcc              |     Mobile Country Codes (MCC) as defined in ITU E.212 for use in identifying mobile stations in wireless telephone networks, particularly GSM and UMTS networks. |
 | mnc              |     Mobile Network Code (MNC) is used in combination with a Mobile Country Code(MCC) to uniquely identify a mobile phone operator or carrier. |
-| mobile_brand     |     Commercial brand associated with the mobile carrier. You may click mobile carrier coverage](https://www.ip2location.com/mobile-carrier-coverage) to view the coverage report. |
+| mobile_brand     |     Commercial brand associated with the mobile carrier. You may click [mobile carrier coverage](https://www.ip2location.com/mobile-carrier-coverage) to view the coverage report. |
 | elevation        |     Average height of city above sea level in meters (m). |
 | usage_type       |     Usage type classification of ISP or company. |
 | address_type     |     IP address types as defined in Internet Protocol version 4 (IPv4) and Internet Protocol version 6 (IPv6). |
-| category         |     The domain category based on IAB Tech Lab Content Taxonomy](https://www.ip2location.com/free/iab-categories). |
+| category         |     The domain category based on [IAB Tech Lab Content Taxonomy](https://www.ip2location.com/free/iab-categories). |
 | district         |     District or county name. |
 | asn              |     Autonomous system number (ASN). BIN databases. |
 | as_name          |     Autonomous system (AS) name. |
