@@ -300,3 +300,30 @@ _**get_country_info(country_code)**_
 | lang_name        | Language name.                                               |
 | cctld            | Country-Code Top-Level Domain.                               |
 
+## Region Class
+
+_**class Region(csv_file_path)**_
+
+  Initiate Region class and load the IP2Location ISO 3166-2 Subdivision Code CSV file. This database is free for download at https://www.ip2location.com/free/iso3166-2
+
+  Parameters:
+
+    csv_file_path (str) – (Required) The file path links to IP2Location ISO 3166-2 Subdivision Code CSV file.
+
+**_get_region_code(country_code, region_name)_**
+
+  Provide a ISO 3166 country code and the region name to get ISO 3166-2 subdivision code for the region.
+
+  Parameters:
+
+    country_code (str) – (Required) Two-character country code based on ISO 3166.
+
+    region_name (str) – (Required) Region or state name.
+
+  Returns:
+
+    Returns the ISO 3166-2 subdivision code of the region.
+
+  Return type:
+
+    str
