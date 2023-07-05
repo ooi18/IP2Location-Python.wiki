@@ -1,1 +1,1 @@
-[IP2Location](https://www.ip2location.com)
+Copyright(C) 2023 by [IP2Location](https://www.ip2location.com)
