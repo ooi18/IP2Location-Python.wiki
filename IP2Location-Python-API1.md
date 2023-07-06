@@ -1,5 +1,5 @@
 ## IP2Location Class
-**_class IP2Location(database_file_path, file_mode)_**
+### **_class IP2Location(database_file_path, file_mode)_**
 
   Initiate the IP2Location class and load the IP2Location BIN database.
 
